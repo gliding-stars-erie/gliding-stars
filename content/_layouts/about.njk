@@ -59,15 +59,36 @@
 
 <section class="section">
   <h2>{{ team_title }}</h2>
+
   <div class="team-grid">
     {% for group in team %}
       <div class="team-group">
         <h3>{{ group.group }}</h3>
-        <ul>
-          {% for member in group.members %}
-            <li>{{ member }}</li>
-          {% endfor %}
-        </ul>
+
+        {% if group.type == "positions" %}
+          <div class="team-entries">
+            {% for entry in group.entries %}
+              <div class="team-entry">
+                <div class="team-entry-title">{{ entry.title }}</div>
+                <div class="team-entry-names">
+                  {{ entry.people | join(", ") }}
+                </div>
+              </div>
+            {% endfor %}
+          </div>
+
+        {% else %}
+          <ul>
+            {% for member in group.members %}
+              <li>
+                {{ member.name }}
+                {% if member.role %}
+                  <span class="team-member-role"><strong><em>({{ member.role }})</em></strong></span>
+                {% endif %}
+              </li>
+            {% endfor %}
+          </ul>
+        {% endif %}
       </div>
     {% endfor %}
   </div>

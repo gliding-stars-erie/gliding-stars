@@ -64,7 +64,7 @@ h1 {
 }
 
 h2 {
-    font-size: clamp(1.5rem, 3vw, 1.9rem);
+    font-size: clamp(2rem, 3vw, 1.9rem);
     position: relative;
 }
 
@@ -78,6 +78,8 @@ h2::after {
     margin: 0.4rem 0 1.2rem;
     border-radius: 2px;
 }
+
+
 
 h3 {
     font-size: 1.2rem;
@@ -362,7 +364,7 @@ p a:active,
 
 .page-hero-overlay h1 {
     color: white;
-    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-size: clamp(2.6rem, 4vw, 2.8rem);
     max-width: 90%;
 }
 
@@ -1250,6 +1252,14 @@ p a:active,
     margin-top: 0.1rem;
 }
 
+.fundraiser-details {
+    font-size: 0.85rem;
+    color: #888;
+    font-style: italic;
+    margin-top: 0.4rem;
+    line-height: 1.45;
+}
+
 .schedule-card h3 {
     margin-bottom: 0.4rem;
 }
@@ -1332,12 +1342,19 @@ p a:active,
 }
 
 .event-title {
+    font-size: 1.2rem;
     font-weight: 700;
     margin-bottom: 0.2rem;
 }
 
 .event-line {
     font-size: 0.9rem;
+}
+
+.event-description {
+    font-size: 0.9rem;
+    margin-top: 0.4rem;
+    line-height: 1.45;
 }
 
 .event-card a {
@@ -1377,7 +1394,18 @@ p a:active,
 }
 
 @media (min-width: 1024px) {
-    .event-grid {
+    .event-grid-count-1,
+    .event-grid-count-2,
+    .event-grid-count-3 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .event-grid-count-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .event-grid-count-5,
+    .event-grid-count-6 {
         grid-template-columns: repeat(3, 1fr);
     }
 }
@@ -1493,6 +1521,7 @@ p a:active,
 .team-group h3 {
     margin-bottom: 0.75rem;
     color: var(--color-brand);
+    font-size: 1.4rem;
 }
 
 .team-group ul {
@@ -1502,7 +1531,37 @@ p a:active,
 
 .team-group li {
     margin-bottom: 0.4rem;
-    font-size: 0.95rem;
+}
+
+/* Team entries */
+.team-entries {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.team-entry {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+}
+
+.team-entry-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    line-height: 1;
+    color: #555;
+    font-style: italic;
+}
+
+.team-entry-names {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.45;
+}
+
+.team-member-role {
+    color: #555;
 }
 
 /* =========================

@@ -134,17 +134,49 @@ collections:
             widget: list
             field: {label: "Item", name: item, widget: string}
 
-          - {label: "Our Team — Title", name: team_title, widget: string}
+          - { label: "Our Team — Title", name: team_title, widget: string }
+
           - label: "Our Team — Groups"
             name: team
             widget: list
-            hint: "Each group is a box (e.g. Leadership, Coaches). Add or remove groups here."
+            summary: "{{group}}"
+            hint: "Each group appears as a card on the About Us page. You can add, remove, and reorder groups."
             fields:
-              - {label: "Group Name", name: group, widget: string}
-              - label: "Members"
+              - { label: "Group Name", name: group, widget: string }
+
+              - label: "Display Format"
+                name: type
+                widget: select
+                options:
+                  - { label: "Positions and Responsibilities", value: positions }
+                  - { label: "People with Optional Titles", value: people }
+                default: people
+                hint: "Choose Positions for leadership roles and operational responsibilities. Choose People for coaches and other staff lists."
+
+              - label: "Positions and Responsibilities"
+                name: entries
+                widget: list
+                required: false
+                collapsed: true
+                summary: "{{title}}"
+                hint: "For leadership positions or responsibilities, add a title and the people associated with it."
+                fields:
+                  - { label: "Title", name: title, widget: string }
+                  - label: "People"
+                    name: people
+                    widget: list
+                    field: { label: "Name", widget: string }
+
+              - label: "People"
                 name: members
                 widget: list
-                field: {label: "Name (and role if applicable)", name: member, widget: string}
+                required: false
+                collapsed: true
+                summary: "{{name}}"
+                hint: "For coaching staff and other lists. Titles are optional."
+                fields:
+                  - { label: "Name", name: name, widget: string }
+                  - { label: "Role or Title (optional)", name: role, widget: string, required: false }
 
 
       # ----------------------------------------------------------
@@ -173,17 +205,31 @@ collections:
             widget: text
             hint: "Supports **bold** and [links](url)."
 
-          - {label: "Events Section Title", name: events_title, widget: string}
+          - { label: "Events Section Title", name: events_title, widget: string }
+
           - label: "Upcoming Events"
             name: skating_events
             widget: list
-            hint: "Each event appears as a card. The Ice Show card should have 'Highlight this card?' turned on."
+            hint: "Each event appears as a card when enabled. Disable finished events to keep them for next year, or add new events as needed."
             fields:
-              - {label: "Event Name", name: title, widget: string}
-              - {label: "Date", name: date, widget: string, hint: "e.g. March 21, 2026"}
-              - {label: "Time", name: time, widget: string, hint: "e.g. 7:00 p.m."}
-              - {label: "Location Name", name: location_name, widget: string}
-              - {label: "Location Website URL", name: location_url, widget: string}
+              - { label: "Event Name", name: title, widget: string }
+
+              - label: "Enable event?"
+                name: enabled
+                widget: boolean
+                default: true
+                required: false
+                hint: "Turn off to hide this event from the website without deleting it."
+
+              - { label: "Date", name: date, widget: string, hint: "e.g. March 21, 2027" }
+              - { label: "Time", name: time, widget: string, hint: "e.g. 7:00 p.m." }
+              - { label: "Location Name", name: location_name, widget: string }
+              - { label: "Location Website URL", name: location_url, widget: string }
+
+              - label: "Description"
+                name: description
+                widget: text
+
               - label: "Highlight this card? (use for the Ice Show)"
                 name: highlight
                 widget: boolean

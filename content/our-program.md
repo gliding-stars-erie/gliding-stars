@@ -13,30 +13,43 @@ update_text: >
   updates! 
 events_title: Upcoming Events
 skating_events:
+  - title: Halloween Party
+    enabled: true
+    date: Monday, October 26, 2026
+    time: 6:00 p.m.
+    location_name: Mercyhurst Ice Center
+    location_url: https://www.mercyhurst.edu
+    description: Come skate in your Halloween costume, enjoy spooky music, and have a frightfully fun time on the ice!
+
   - title: Skate with the Otters
-    date: TBD
-    time: 6:30 p.m.
+    enabled: true
+    date: Saturday, November 28, 2026
+    time: 6:00 p.m.
     location_name: Erie Insurance Arena
     location_url: https://erieinsurancearena.com
+    description: Cheer on the Erie Otters as our Stars take the ice during the first intermission! Skaters and volunteers receive free tickets, and parents can get discounted tickets by talking with the ladies at the Monday night check-in table.
+
   - title: Annual Ice Show
-    date: March 20, 2027
+    enabled: true
+    date: Saturday, March 20, 2027
     time: 7:00 p.m.
     location_name: Mercyhurst Ice Center
     location_url: https://www.mercyhurst.edu
+    description: Join us for our annual end-of-season ice show, featuring our Stars and volunteers performing choreographed skating routines alongside special guest skaters. Celebrate the hard work, growth, and joy of our Stars!
     highlight: true
+
   - title: Banquet
-    date: March 25, 2027
+    enabled: true
+    date: Thursday, March 25, 2027
     time: 5:30 p.m.
     location_name: Ambassador Conference Center
     location_url: https://ambassadorerie.com
+    description: Celebrate another wonderful season with our Stars and volunteers at a special end-of-season banquet honoring their accomplishments, friendships, and dedication.
 fundraisers_title: Fundraisers
 fundraisers:
-  - title: Bingo Fundraiser
-    date: Date TBD
-    details: Location TBD
   - title: Stanganelli’s Fundraiser
-    date: Date TBD
-    details: Food sale
+    date: October 5–26
+    details: Support Gliding Stars of Erie through our Stanganelli’s food fundraiser! Sell to friends, family, and others in the community to help support our program. Order forms are due October 26, with pickup on Monday, November 23.
   - title: Daffin’s Candies Fundraiser
     date: Date TBD
     details: Candy bar sale

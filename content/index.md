@@ -29,7 +29,7 @@ quick_links:
     button: Join Us
     image: /assets/images/home3.jpg
 hero_logo: /assets/images/logo.png
-feature_enabled: true
+feature_enabled: false
 feature:
   title: Emma & Dan’s Journey
   body: >

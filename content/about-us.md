@@ -73,45 +73,74 @@ what_list:
   - The season wraps up with a celebratory banquet honoring all of our Stars and
     volunteers.
 team_title: Our Team
+
 team:
   - group: Leadership
-    members:
-      - Linda Althof — Executive Director
-      - John Fox — President
-      - Derrick Divell — Vice President
-      - Christine Divell — Secretary
-      - Alex Siford — Treasurer
+    type: positions
+    entries:
+      - title: Executive Director
+        people:
+          - Linda Althof
+      - title: President
+        people:
+          - John Fox
+      - title: Vice President
+        people:
+          - Derrick Divell
+      - title: Secretary
+        people:
+          - Christine Divell
+      - title: Treasurer
+        people:
+          - Alex Siford
+
   - group: Operations
-    members:
-      - "Equipment: Jim DiSanti, Betsey Gotham, Chris Gotham, Sean Gotham, Tim
-        Hurst, Heidi Schultz"
-      - "Fundraising: Terry Bowers, Barb DiSanti, Sue Moczulski, Cheryl Oleski,
-        Gabby Ottavio"
-      - Terry Bowers — Weekly Check-In
-      - Barb DiSanti — Weekly Check-In
-      - Gabby Ottavio — Music
+    type: positions
+    entries:
+      - title: Equipment
+        people:
+          - Jim DiSanti
+          - Betsey Gotham
+          - Chris Gotham
+          - Sean Gotham
+          - Tim Hurst
+          - Heidi Schultz
+      - title: Fundraising
+        people:
+          - Terry Bowers
+          - Barb DiSanti
+          - Sue Moczulski
+          - Cheryl Oleski
+      - title: Weekly Check-In
+        people:
+          - Terry Bowers
+          - Barb DiSanti
+          - Christine Divell
+
   - group: Coaches
+    type: people
     members:
-      - Linda Althof — Executive Director
-      - Kassie Bidwell
-      - Maura Chrostowski
-      - Katherine Haines
-      - Debi Rearick
-      - Greg Lazzara
-      - Kristin Lazzara
-      - Alexis Mattocks
+      - name: Linda Althof
+        role: Executive Director
+      - name: Kassie Bidwell
+      - name: Maura Chrostowski
+      - name: Greg Lazzara
+      - name: Kristin Lazzara
+      - name: Alexis Mattocks
+      - name: Debi Rearick
+
   - group: Assistant Coaches
+    type: people
     members:
-      - Aubrey Bidwell-Ray
-      - Gina Cappello
-      - Maja Gyasi
-      - Alex Kitchen
-      - Madelyn Proper
-      - Makayla Rasmus
-      - Ariane Tardif
+      - name: Maja Gyasi
+      - name: Madelyn Proper
+      - name: Makayla Rasmus
+      - name: Ariane Tardif
+
   - group: Student Coaches
+    type: people
     members:
-      - Jeff Buyer
-      - Carly Fitzpatrick
-      - Janelle Gilson
+      - name: Jeff Buyer
+      - name: Carly Fitzpatrick
+      - name: Janelle Gilson
 ---

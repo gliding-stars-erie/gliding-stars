@@ -21,26 +21,36 @@
 {% endif %}
 
 <!-- SKATING EVENTS -->
+{% set active_events = skating_events | selectattr("enabled") | list %}
+
 <section class="section">
   <h2>{{ events_title }}</h2>
 
-  <div class="event-grid">
-    {% for e in skating_events %}
+  <div class="event-grid event-grid-count-{{ active_events | length }}">
+    {% for e in active_events %}
       <div class="event-card {% if e.highlight %}event-card-featured{% endif %}">
 
         <div class="event-title">{{ e.title }}</div>
 
         <div class="event-line">
-          <strong>Date:</strong> {{ e.date }}
+          Date: <strong>{{ e.date }}</strong>
         </div>
 
         <div class="event-line">
-          <strong>Time:</strong> {{ e.time }}
+          Time: <strong>{{ e.time }}</strong>
         </div>
 
         <div class="event-line">
-          <strong>Location:</strong>
-          <a href="{{ e.location_url }}" target="_blank">{{ e.location_name }}</a>
+          Location:
+          <strong>
+            <a href="{{ e.location_url }}" target="_blank" rel="noopener noreferrer">
+              {{ e.location_name }}
+            </a>
+          </strong>
+        </div>
+
+        <div class="event-description">
+          <em>{{ e.description }}</em>
         </div>
 
       </div>
@@ -57,7 +67,7 @@
             <span class="extra-session-date">{{ f.title }}</span>
             <span class="extra-session-time">{{ f.date }}</span>
             {% if f.details %}
-              <span class="extra-session-details">{{ f.details }}</span>
+              <span class="fundraiser-details">{{ f.details }}</span>
             {% endif %}
           </li>
         {% endfor %}

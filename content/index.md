@@ -57,7 +57,7 @@ feature:
   image: /assets/images/emma-and-dan.jpeg
 hero_video: /assets/video/hero.mp4
 show:
-  title: The Ice Show
+  title: Our Annual Ice Show
   video: https://www.youtube.com/embed/0qNn9nf9P-4
   text: >
     Each season builds toward a final performance where every skater has the

@@ -11,7 +11,7 @@ update_title: Important Update
 update_text: >
   The 2026–2027 season schedule will be released shortly. Check back here for
   updates! 
-events_title: Upcoming Events
+events_title: Annual Events
 skating_events:
   - title: Halloween Party
     enabled: true
@@ -19,7 +19,7 @@ skating_events:
     time: 6:00 p.m.
     location_name: Mercyhurst Ice Center
     location_url: https://www.mercyhurst.edu
-    description: Come skate in your Halloween costume, enjoy spooky music, and have a frightfully fun time on the ice!
+    description: Come skate in your Halloween costume, enjoy spooky music, grab some treats, and have a frightfully fun time on the ice!
 
   - title: Skate with the Otters
     enabled: true
@@ -27,7 +27,15 @@ skating_events:
     time: 6:00 p.m.
     location_name: Erie Insurance Arena
     location_url: https://erieinsurancearena.com
-    description: Cheer on the Erie Otters as our Stars take the ice during the first intermission! Skaters and volunteers receive free tickets, and parents can get discounted tickets by talking with the ladies at the Monday night check-in table.
+    description: Cheer on the Erie Otters as our Stars take the ice during the first intermission! Skaters and volunteers receive free tickets, and parents can get discounted tickets by talking with the ladies at the Monday night check-in table. Be sure to check out the basket raffle happening during the game, too!
+
+  - title: Christmas Party
+    enabled: true
+    date: Monday, December 21, 2026
+    time: 6:00 p.m.
+    location_name: Mercyhurst Ice Center
+    location_url: https://www.mercyhurst.edu
+    description: Celebrate the holiday season with our Stars and volunteers as we enjoy Christmas music, festive fun, and time together before heading into a short holiday break!
 
   - title: Annual Ice Show
     enabled: true
@@ -51,8 +59,8 @@ fundraisers:
     date: October 5–26
     details: Support Gliding Stars of Erie through our Stanganelli’s food fundraiser! Sell to friends, family, and others in the community to help support our program. Order forms are due October 26, with pickup on Monday, November 23.
   - title: Daffin’s Candies Fundraiser
-    date: Date TBD
-    details: Candy bar sale
+    date: Beginning December 7
+    details: Support Gliding Stars of Erie through our Daffin’s Candies fundraiser! Sell delicious candy bars to friends, family, and others in the community to help raise funds for our program.
 schedule_title: 2026–2027 Practice Schedule
 monday_label: Regular Monday Sessions
 monday_time: 6:00–7:15 p.m.
